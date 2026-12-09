@@ -6,3 +6,5 @@ while num > 0:
         count+= 1
         num=num//10 
 print (count)
+
+#TC -> O(log 10 (N))
