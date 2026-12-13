@@ -1,8 +1,12 @@
-n = int(input("enter a number"))
+from math import sqrt
 
+n = int(input("enter a number"))
+num=n
 result = []
-for i in range (1,n+1):
-    if n % i == 0:
+for i in range (1,int(sqrt(num))+1):
+    if num % i == 0:
         result.append(i)
-print(result)
+        if num//i !=i:
+            result.append(num//i)
+
     
